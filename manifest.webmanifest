@@ -1,0 +1,17 @@
+{
+  "name": "Cadencia",
+  "short_name": "Cadencia",
+  "description": "Toma de pedidos y despachos",
+  "lang": "es-CL",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#25306B",
+  "theme_color": "#25306B",
+  "icons": [
+    {"src": "icon-192-c1.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
+    {"src": "icon-512-c1.png", "sizes": "512x512", "type": "image/png", "purpose": "any"},
+    {"src": "icon-maskable-512-c1.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ]
+}
