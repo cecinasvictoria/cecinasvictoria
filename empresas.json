@@ -1,0 +1,17 @@
+{
+  "victoria": {
+    "nombre": "Cecinas Victoria",
+    "url": "https://cwesxviuxydtpzntfosg.supabase.co",
+    "anon": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImN3ZXN4dml1eHlkdHB6bnRmb3NnIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTQ5MTQ5MjQsImV4cCI6MjExMDQ5MDkyNH0.KB002pxAPkZyx8TMqgbX8bxq9C9m8Dn1jLTDujmhqTA",
+    "push": "BAkRZRnSiLWRk2gMClV6eJtQrXjQ0tVpuRWDhribK3_jq7UmbePlhQDgj6LvMSx5_4bb-0EmT5V5NFTNI6m1omU",
+    "plan": true,
+    "activa": true
+  },
+  "prueba": {
+    "nombre": "Empresa de prueba",
+    "url": "https://nglotqbhkdcuyiaqptwx.supabase.co",
+    "anon": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Im5nbG90cWJoa2RjdXlpYXFwdHd4Iiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTY2NTU4NjMsImV4cCI6MjExMjIzMTg2M30.CPblLp1gbK-RAlWaIPde0fyQwsFNCsByQfb7Dk5OrkA",
+    "plan": false,
+    "activa": false
+  }
+}
